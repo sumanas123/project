@@ -1,0 +1,470 @@
+.main{
+   
+   width: 100%;
+}
+
+
+.mini-box{
+     
+     width: 40%;
+    
+     margin-top: 20px;
+     margin-left: 30%;
+     text-align: center;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     color: gray;
+     font-size: 15px;
+}
+.sub-box{
+    
+     width: 50%;
+     /* height: 60px; */
+     /* margin-top: 20px; */
+     margin-left: 25%;
+    
+}
+.sub-box1{
+     
+     width: 100%;
+     
+     font-size: 40px;
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     text-align: center;
+     font-weight: bold;
+}
+.sub-box2{
+     font-weight: bold;
+    
+     width: 100%;
+     
+     font-size: 40px;
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     text-align: center;
+     
+    
+}
+.img_box{
+    /* border: 1px solid red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    /* position: relative; */
+
+ 
+}
+.im{
+    height: 200px;
+    width: 250px;
+    /* border: 1px solid blue; */
+    margin: 0px 15px 0px 0px;
+     background-image: url(ani.jpg);
+    background-size: cover;
+    position: relative;
+     overflow: hidden;
+}
+.im2{
+    height: 200px;
+    width: 250px;
+    /* border: 1px solid blue; */
+    margin: 0px 15px 0px 0px;
+    background-image: url(mona.jpg);
+    background-size: cover;
+    position: relative;
+     overflow: hidden;
+}
+
+
+.im3{
+    height: 200px;
+    width: 250px;
+    /* border: 1px solid blue; */
+    margin: 0px 15px 0px 0px;
+     background-image: url(photo1.jpg);
+    background-size: cover;
+    position: relative;
+     overflow: hidden;
+}
+    
+
+    
+
+
+.im_box{
+   height: 100%;
+    width: 250px;
+    
+    /* border: 1px solid red; */
+     background:linear-gradient(rgba(250, 249, 249, 0.164),black);
+     position: absolute;
+     top: 0;
+    
+}
+.im_box:hover{
+   top: 280px;
+   
+   
+  
+}
+
+.im_sub_box{
+    /* border: 1px solid red; */
+    height: 50px;
+    margin-top: 147px;
+    display: flex;
+    position: absolute;
+   
+}
+.circle{
+border: 1px solid rgb(20, 165, 20);
+width: 40px;
+height: 40px;
+border-radius: 50%;
+margin-left: 10px;
+}
+.circle2{
+  border: 1px solid rgb(27, 197, 27);
+width: 30px;
+height: 30px;
+border-radius: 50%;
+margin: 4px 3px 5px 4px;
+  
+}
+.circle2 img{
+    height: 30px;
+    width: 30px;
+    background: green;
+    border-radius: 50%;
+
+    object-fit: cover;
+
+}
+p{
+    color: white;
+}
+.icon{
+    /* border: 1px solid blue; */
+    
+}
+.icon i{
+    font-size: 15px;
+    color: white;
+    padding:15px 0px 0px 15px;
+}
+@media(max-width:800px){
+.main{
+   
+   width: 100%;
+}
+
+
+.mini-box{
+     
+     width: 40%;
+    
+     margin-top: 20px;
+     margin-left: 30%;
+     text-align: center;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     color: gray;
+     font-size: 15px;
+}
+.sub-box{
+    
+     width: 50%;
+     /* height: 60px; */
+     /* margin-top: 20px; */
+     margin-left: 25%;
+    
+}
+.sub-box1{
+     
+     /* width: 100%; */
+     
+     font-size: 40px;
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     text-align: center;
+     font-weight: bold;
+     margin: 0px 0px 0px 10px;
+}
+.sub-box2{
+     font-weight: bold;
+    
+     /* width: 100%; */
+     
+     font-size: 40px;
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     text-align: center;
+      margin: 0px 0px 0px 10px;
+}
+    
+
+.img_box{
+    /* border: 1px solid red; */
+    display: flex;
+    /* align-items: center; */
+    justify-content: flex-start;
+    margin-top: 20px;
+    flex-wrap: wrap;
+  
+ 
+}
+.im{
+    height: 200px;
+    width: 250px;
+    /* border: 1px solid blue; */
+    margin:10px 15px 5px 0px;
+     background-image: url(ani.jpg);
+    background-size: cover;
+    position: relative;
+     overflow: hidden;
+}
+.im2{
+    height: 200px;
+    width: 250px;
+    /* border: 1px solid blue; */
+    margin: 10px 15px 5px 0px;
+    background-image: url(mona.jpg);
+    background-size: cover;
+    position: relative;
+     overflow: hidden;
+}
+
+
+.im3{
+    height: 200px;
+    width: 250px;
+    /* border: 1px solid blue; */
+    margin: 10px 15px 5px 0px;
+     background-image: url(photo1.jpg);
+    background-size: cover;
+    position: relative;
+     overflow: hidden;
+}
+    
+
+    
+
+
+.im_box{
+   height: 100%;
+    width: 250px;
+    
+    /* border: 1px solid red; */
+     background:linear-gradient(rgba(250, 249, 249, 0.164),black);
+     position: absolute;
+     top: 0;
+    
+}
+.im_box:hover{
+   top: 280px;
+   
+   
+  
+}
+
+.im_sub_box{
+    /* border: 1px solid red; */
+    height: 50px;
+    margin-top: 147px;
+    display: flex;
+    position: absolute;
+   
+}
+.circle{
+border: 1px solid rgb(20, 165, 20);
+width: 40px;
+height: 40px;
+border-radius: 50%;
+margin-left: 10px;
+}
+.circle2{
+  border: 1px solid rgb(27, 197, 27);
+width: 30px;
+height: 30px;
+border-radius: 50%;
+margin: 4px 3px 5px 4px;
+  
+}
+.circle2 img{
+    height: 30px;
+    width: 30px;
+    background: green;
+    border-radius: 50%;
+
+    object-fit: cover;
+
+}
+p{
+    color: white;
+}
+.icon{
+    /* border: 1px solid blue; */
+    
+}
+.icon i{
+    font-size: 15px;
+    color: white;
+    padding:15px 0px 0px 15px;
+}
+}
+@media(max-width:400px){
+    .main{
+   
+   width: 100%;
+}
+
+
+.mini-box{
+     
+     width: 40%;
+    
+     margin-top: 20px;
+     margin-left: 30%;
+     text-align: center;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     color: gray;
+     font-size: 15px;
+}
+.sub-box{
+    
+     width: 50%;
+     /* height: 60px; */
+     /* margin-top: 20px; */
+     margin-left: 25%;
+    
+}
+.sub-box1{
+     
+     width: 100%;
+     
+     font-size: 40px;
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     text-align: center;
+     font-weight: bold;
+      margin: 0px 0px 0px 10px;
+}
+
+.sub-box2{
+     font-weight: bold;
+    
+     width: 100%;
+     
+     font-size: 40px;
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     text-align: center;
+      margin: 0px 0px 0px 10px;
+}
+    
+
+.img_box{
+    /* border: 1px solid red; */
+    /* display: flex;
+    align-items: center;
+    justify-content: center; */
+    margin-top: 20px;
+     flex-wrap: wrap;
+    flex-direction: column;
+    /* position: relative; */
+
+ 
+}
+.im{
+    height: 200px;
+    width: 250px;
+    /* border: 1px solid blue; */
+    margin: 10px 15px 5px 0px;
+     background-image: url(ani.jpg);
+    background-size: cover;
+    position: relative;
+     overflow: hidden;
+}
+.im2{
+    height: 200px;
+    width: 250px;
+    /* border: 1px solid blue; */
+    margin: 10px 15px 5px 0px;
+    background-image: url(mona.jpg);
+    background-size: cover;
+    position: relative;
+     overflow: hidden;
+}
+
+
+.im3{
+    height: 200px;
+    width: 250px;
+    /* border: 1px solid blue; */
+    margin: 10px 15px 5px 0px;
+     background-image: url(photo1.jpg);
+    background-size: cover;
+    position: relative;
+     overflow: hidden;
+}
+    
+
+    
+
+
+.im_box{
+   height: 100%;
+    width: 250px;
+    
+    /* border: 1px solid red; */
+     background:linear-gradient(rgba(250, 249, 249, 0.164),black);
+     position: absolute;
+     top: 0;
+    
+}
+.im_box:hover{
+   top: 280px;
+   
+   
+  
+}
+
+.im_sub_box{
+    /* border: 1px solid red; */
+    height: 50px;
+    margin-top: 147px;
+    display: flex;
+    position: absolute;
+   
+}
+.circle{
+border: 1px solid rgb(20, 165, 20);
+width: 40px;
+height: 40px;
+border-radius: 50%;
+margin-left: 10px;
+}
+.circle2{
+  border: 1px solid rgb(27, 197, 27);
+width: 30px;
+height: 30px;
+border-radius: 50%;
+margin: 4px 3px 5px 4px;
+  
+}
+.circle2 img{
+    height: 30px;
+    width: 30px;
+    background: green;
+    border-radius: 50%;
+
+    object-fit: cover;
+
+}
+p{
+    color: white;
+}
+.icon{
+    /* border: 1px solid blue; */
+    
+}
+.icon i{
+    font-size: 15px;
+    color: white;
+    padding:15px 0px 0px 15px;
+}
+}
